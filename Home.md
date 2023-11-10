@@ -154,16 +154,15 @@ This translates to the following in CAST Enlighten: 
 |  		          |          |DARTFLUTTERAbstractClass| |   
 |accessLink|DARTFLUTTERMethodFunction|DARTFLUTTERClass| |   
 |  		   |DARTFLUTTERUntMethodFunction          |DARTFLUTTERAbstractClass| |   
-|callLink|DARTFLUTTERClass|DARTFLUTTERClass|Some searches to super calls and deep references from 
-methods to their children variables are suppressed to 
-improve performances. They can be reactivated by means of 
-flags in Python sources.|   
+|callLink|DARTFLUTTERClass|DARTFLUTTERClass|Some searches to super calls and deep references from |
+|  		          |          	   ||methods to their children variables are suppressed to  |
+|  		          |          	   ||improve performances. They can be reactivated by means of  |
+|  		          |          	   ||flags in Python sources.|   
 |  		 |DARTFLUTTERAbstractClass|DARTFLUTTERMethodFunction||   
 |  		 |DARTFLUTTERMethodFunction|DARTFLUTTERVariable||   
 |  		 |DARTFLUTTERUntMethodFunction|DARTFLUTTERUntVariable||   
 |  		 |DARTFLUTTERWidget|DARTFLUTTERUntMethodFunction| |   
 |  		 |DARTFLUTTERLambda|| |   
-
 
 <a name="linksother"></a>
 # List of links with other  objects
