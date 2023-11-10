@@ -148,9 +148,25 @@ This translates to the following in CAST Enlighten: 
 
 <a name="linksother"></a>
 # List of links with other  objects
-| link type       | Caller type     | Callee type     | Comment                                                         | 
-| ----------------|:----------------|:----------------|:----------------------------------------------------------------|
-                                                         |
+| link type       | Caller type    | Callee type     | Comment                                                         | 
+| ----------------|:---------------|:----------------|:----------------------------------------------------------------|
+|includeLink      |SourceFile	   |DARTFLUTTERClass| 																   |   
+|  		          |          	   |DARTFLUTTERAbstractClass| |   
+|  		          |          	   |DARTFLUTTERMethodFunction| |   
+|  		          |          	   |DARTFLUTTERVariable| |   
+|  		          |          	   |DARTFLUTTERUntVariable| |   
+|  		          |          	   |DARTFLUTTERUntMethodFunction| |   
+|inheritExtendLink|DARTFLUTTERClass|DARTFLUTTERClass| |   
+|  		          |          |DARTFLUTTERAbstractClass| |   
+|accessLink|DARTFLUTTERMethodFunction|DARTFLUTTERClass| |   
+|  		   |DARTFLUTTERUntMethodFunction          |DARTFLUTTERAbstractClass| |   
+|callLink|DARTFLUTTERClass|DARTFLUTTERClass|Some searches to super calls and deep references from|   
+|  		 |DARTFLUTTERAbstractClass|DARTFLUTTERMethodFunction|methods to their children variables are suppressed to|   
+|  		 |DARTFLUTTERMethodFunction|DARTFLUTTERVariableimprove performances. They can be reactivated by means of|   
+|  		 |DARTFLUTTERUntMethodFunction|DARTFLUTTERUntVariable|flags in Python sources.|   
+|  		 |DARTFLUTTERWidget|DARTFLUTTERUntMethodFunction| |   
+|  		 |DARTFLUTTERLambda|| |   
+                                                  |
 
 
 <a name="graphical"></a>
