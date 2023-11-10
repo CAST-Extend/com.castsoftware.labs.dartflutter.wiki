@@ -142,12 +142,6 @@ This translates to the following in CAST Enlighten: 
 
 <a name="links"></a>
 # List of links between custom objects
-| link type       | Caller type     | Callee type     | Comment                                                         | 
-| ----------------|:----------------|:----------------|:----------------------------------------------------------------|
-
-
-<a name="linksother"></a>
-# List of links with other  objects
 | link type       | Caller type    | Callee type     | Comment                                                         | 
 | ----------------|:---------------|:----------------|:----------------------------------------------------------------|
 |includeLink      |SourceFile	   |DARTFLUTTERClass| 																   |   
@@ -160,13 +154,19 @@ This translates to the following in CAST Enlighten: 
 |  		          |          |DARTFLUTTERAbstractClass| |   
 |accessLink|DARTFLUTTERMethodFunction|DARTFLUTTERClass| |   
 |  		   |DARTFLUTTERUntMethodFunction          |DARTFLUTTERAbstractClass| |   
-|callLink|DARTFLUTTERClass|DARTFLUTTERClass|Some searches to super calls and deep references from|   
-|  		 |DARTFLUTTERAbstractClass|DARTFLUTTERMethodFunction|methods to their children variables are suppressed to|   
-|  		 |DARTFLUTTERMethodFunction|DARTFLUTTERVariableimprove performances. They can be reactivated by means of|   
-|  		 |DARTFLUTTERUntMethodFunction|DARTFLUTTERUntVariable|flags in Python sources.|   
+|callLink|DARTFLUTTERClass|DARTFLUTTERClass|Some searches to super calls and deep references from 
+methods to their children variables are suppressed to 
+improve performances. They can be reactivated by means of 
+flags in Python sources.|   
+|  		 |DARTFLUTTERAbstractClass|DARTFLUTTERMethodFunction||   
+|  		 |DARTFLUTTERMethodFunction|DARTFLUTTERVariable||   
+|  		 |DARTFLUTTERUntMethodFunction|DARTFLUTTERUntVariable||   
 |  		 |DARTFLUTTERWidget|DARTFLUTTERUntMethodFunction| |   
 |  		 |DARTFLUTTERLambda|| |   
-                                                  |
+
+
+<a name="linksother"></a>
+# List of links with other  objects
 
 
 <a name="graphical"></a>
