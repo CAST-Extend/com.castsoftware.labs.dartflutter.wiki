@@ -128,14 +128,14 @@ The following objects will be displayed in CAST Enlighten.
 
 |icon|Object ID   |Object Type   | Description |  
 | ---| ----------------|:----------------|:----------------|
-|<img src="https://github.com/CAST-Extend/com.castsoftware.labs.dartflutter/main/DARTFLUTTERAbstractClass.ico" alt="Abstract Class" width="32" height="32"> |DARTFLUTTERAbstractClass|DARTFLUTTER Abstract Class|
-|<img src="https://github.com/CAST-Extend/com.castsoftware.labs.dartflutter/main/DARTFLUTTERClass.ico" alt="Class" width="32" height="32" >|DARTFLUTTERClass|DARTFLUTTER Class|
-|<img src="https://github.com/CAST-Extend/com.castsoftware.labs.dartflutter/main/DARTFLUTTERMethodFunction.ico" alt="Method or Function" width="32" height="32"> |DARTFLUTTERMethodFunction|DARTFLUTTER Method or Function|
-|<img src="https://github.com/CAST-Extend/com.castsoftware.labs.dartflutter/main/DARTFLUTTERVariable.ico" alt="Variable" width="32" height="32"> |DARTFLUTTERVariable|DARTFLUTTER Variable|
-|<img src="https://github.com/CAST-Extend/com.castsoftware.labs.dartflutter/main/DARTFLUTTERLambda.ico" alt="Lambda Function" width="32" height="32"> |DARTFLUTTERLambda|DARTFLUTTER Lambda Function|
-|<img src="https://github.com/CAST-Extend/com.castsoftware.labs.dartflutter/main/DARTFLUTTERWidget.ico" alt="Widget" width="32" height="32"> |DARTFLUTTERWidget|DARTFLUTTER Widget|
-|<img src="https://github.com/CAST-Extend/com.castsoftware.labs.dartflutter/main/DARTFLUTTERUntVariable.ico" alt="Untyped Variable" width="32" height="32"> |DARTFLUTTERUntVariable|DARTFLUTTER Untyped Variable|
-|<img src="https://github.com/CAST-Extend/com.castsoftware.labs.dartflutter/main/DARTFLUTTERUntMethodFunction.ico" alt="Untyped Method or Function" width="32" height="32"> |DARTFLUTTERUntMethodFunction|DARTFLUTTER Untyped Method or Function|
+|<img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.dartflutter/main/DARTFLUTTERAbstractClass.ico" alt="Abstract Class" width="32" height="32"> |DARTFLUTTERAbstractClass|DARTFLUTTER Abstract Class|
+|<img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.dartflutter/main/DARTFLUTTERClass.ico" alt="Class" width="32" height="32" >|DARTFLUTTERClass|DARTFLUTTER Class|
+|<img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.dartflutter/main/DARTFLUTTERMethodFunction.ico" alt="Method or Function" width="32" height="32"> |DARTFLUTTERMethodFunction|DARTFLUTTER Method or Function|
+|<img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.dartflutter/main/DARTFLUTTERVariable.ico" alt="Variable" width="32" height="32"> |DARTFLUTTERVariable|DARTFLUTTER Variable|
+|<img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.dartflutter/main/DARTFLUTTERLambda.ico" alt="Lambda Function" width="32" height="32"> |DARTFLUTTERLambda|DARTFLUTTER Lambda Function|
+|<img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.dartflutter/main/DARTFLUTTERWidget.ico" alt="Widget" width="32" height="32"> |DARTFLUTTERWidget|DARTFLUTTER Widget|
+|<img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.dartflutter/main/DARTFLUTTERUntVariable.ico" alt="Untyped Variable" width="32" height="32"> |DARTFLUTTERUntVariable|DARTFLUTTER Untyped Variable|
+|<img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.dartflutter/main/DARTFLUTTERUntMethodFunction.ico" alt="Untyped Method or Function" width="32" height="32"> |DARTFLUTTERUntMethodFunction|DARTFLUTTER Untyped Method or Function|
 
  
 This translates to the following in CAST Enlighten: 
