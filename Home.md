@@ -7,6 +7,7 @@ The extension is published under GNU LGPL v3 open source license
 # Table of content
 - [Introduction](#introduction)
 - [In what situation should you install this extension?](#situation)
+- [Use cases](#usecases)
 - [CAST AIP versions compatibility](#aipcompatibility)
 - [Supported DBMS servers](#supporteddbms)
 - [Configuration instructions](#configuration)
@@ -31,12 +32,19 @@ This is an extension for the DART Language.
 <a name="situation"></a>
 # In what situation should you install this extension?
 If your application contains DART source code and you want to view these object types and their links with other objects, then you should install this extension.
-Dart source files are with file extension *.dart.
 
-Use Cases of Extension:
-- Function Point Counting
-- Application Discovery in Imaging
-- Quality 
+<a name="usecases"></a>
+# Use cases
+
+This extension provides the following support:
+* **Knowledge Discovery** : a green tick indicates that Knowledge Discovery with CAST Imaging is supported, as far as links accuracy permits
+* **Function Points (transactions)**: a green tick indicates that OMG Function Point counting and Transaction Risk Index are supported
+* **Sizing**: a green tick indicates that the quality model can measure technical sizes
+* **Quality**: a green tick indicates that a minimum set of Quality Rules exists
+
+| Knowledge Discovery | FP count  | Sizing | Quality |
+|:-------------------:|:---------:|:------:|:-------:|
+| ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | ![](https://github.com/CAST-Extend/resourceALT/blob/master/error.png) | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)| 
 
 <a name="aipcompatibility"></a>
 # CAST AIP versions compatibility
