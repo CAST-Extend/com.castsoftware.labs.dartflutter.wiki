@@ -174,9 +174,9 @@ This translates to the following in CAST Enlighten: 
 
 <a name="rules"></a>
 # List of quality rules
-
-
-|2581102|Avoid initializers in abstract fields (DARTFLUTTER)|
+| Rule ID       | Rule Name    |  
+| ----------------|:---------------|
+|2581102|Avoid initializers in abstract fields DARTFLUTTER|
 |2581104|Avoid invoking abstract members (DARTFLUTTER)|
 |2581106|Avoid exports with the same name (DARTFLUTTER)|
 |2581108|Avoid ambiguous extension member access (DARTFLUTTER)|
