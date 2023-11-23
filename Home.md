@@ -567,4 +567,4 @@ This translates to the following in CAST Enlighten: 
 * Initial version created by Cast Labs Community.
 
 ## Version 1.0.1 Release Notes
-* Fixed issues to make it compatible with latest AIP Core.
+* Fixed issues to make it compatible with latest AIP Core and AIP Console.
