@@ -571,3 +571,6 @@ This translates to the following in CAST Enlighten: 
 
 ## Version 1.0.2 Release Notes
 * Fixed issues to make it compatible with latest AIP Core and AIP Console.
+
+## Version 1.0.3 Release Notes
+* fixed issues for debugging and optimization
