@@ -145,8 +145,10 @@ This translates to the following in CAST Enlighten: 
 <a name="graphical"></a>
 # Sample graphical view in Enlighten
 
+
 <a name="rules"></a>
 NA
+
 
 <a name="knownIssues"></a>
 # Known issues
