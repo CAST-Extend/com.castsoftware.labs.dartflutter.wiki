@@ -574,3 +574,6 @@ This translates to the following in CAST Enlighten: 
 
 ## Version 1.0.3 Release Notes
 * fixed issues for debugging and optimization
+
+## Version 1.0.5 Release Notes
+* mapping of rules on ISO 5055
